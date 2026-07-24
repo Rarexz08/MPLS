@@ -9,7 +9,7 @@ terraform {
 
 # Recuerda verificar si la IP de tu EVE-NG sigue siendo la misma
 provider "eveng" {
-  host     = "http://10.40.71.98"
+  host     = "http://10.40.27.41"
   username = "admin"
   password = "eve"
 }
